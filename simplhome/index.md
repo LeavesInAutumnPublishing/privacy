@@ -104,4 +104,4 @@ If you have questions about this policy or wish to
 request deletion of information held by us, please contact
 Leaves in Autumn Publishing.
 
-Email: 
+Email: leavesinautumnpublishing@gmail.com
