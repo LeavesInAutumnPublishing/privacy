@@ -30,6 +30,9 @@ household or travel records to our servers.
 Your information may be included in device backups
 according to your Apple device settings.
 
+Your information may also be transferred when you migrate to a new device or restore a backup. 
+Restoring an earlier backup may restore previously deleted information.
+
 ## Optional artificial intelligence
 
 On supported devices, SimplHome may use Apple's on-device
