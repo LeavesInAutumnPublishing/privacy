@@ -12,3 +12,4 @@ personal information under your control.
 Select an application below to read its privacy policy.
 
 - [SimplHome](./simplhome/)
+- [SimplPour](./simplpour/)
